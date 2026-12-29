@@ -1,0 +1,6 @@
+{
+  "name": "IPTV Sunugal Pro",
+  "description": "Plateforme IPTV professionnelle avec 11 sources M3U et EPG XMLTV, proxy anti-coupure automatique, lecteur HLS ultra-rapide et guide TV interactif en français.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
